@@ -18,6 +18,7 @@ Python notebooks that accompany the MIE312 lectures (University of Toronto). Eac
 |---|---|---|
 | Lectures 1–2 | Flat-plate boundary-layer explorer: the Blasius equation solved by shooting, the momentum integral, flat-plate drag from laminar to fully rough | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch7/L1-2_Flat_Plate_Explorer.ipynb) |
 | Lecture 4 | Thwaites separation explorer: laminar separation for any *U*(*x*); Examples 7.20, 7.21 and 7.23 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch7/L4_Thwaites_Explorer.ipynb) |
+| Lecture 6 (whole chapter) | Chapter 7 interactive notebook: flat-plate boundary-layer growth and skin friction, sphere drag from creeping flow through the drag crisis, terminal settling velocity, and exam practice (2025 Final Q4; 2022 Q5) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch7/Chapter7_Interactive.ipynb) |
 
 ---
 Prof. Pierre Sullivan, Department of Mechanical and Industrial Engineering, University of Toronto.
