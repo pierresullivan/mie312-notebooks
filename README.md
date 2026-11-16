@@ -11,6 +11,7 @@ Python notebooks that accompany the MIE312 lectures (University of Toronto). Eac
 | Lecture 4 | Friction-factor explorer: Colebrook, Haaland and Swamee–Jain; Moody chart; Examples 6.12–6.16, including the explicit *Q* and *D* formulas | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch6/L4_Friction_Factor_Explorer.ipynb) |
 | Lecture 5 | System-curve explorer: Example 6.19's system curve, Example 6.21 with minor losses, the *There Will Be Blood* pipeline | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch6/L5_System_Curve_Explorer.ipynb) |
 | Lecture 6 | Pipe-network explorer: series and parallel, three-reservoir junctions, *Brazil*, *Chinatown*, Hardy Cross and Newton | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch6/L6_Pipe_Network_Explorer.ipynb) |
+| Lecture 6 (whole chapter) | Chapter 6 interactive notebook: Colebrook, Haaland and Swamee–Jain; Moody diagram; a pipe-flow, sizing and minor-loss calculator; and exam practice (2025 Final Q1b, Q1c and Q5; 2022 Q3 and Q4) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch6/Chapter6_Interactive.ipynb) |
 
 ## Chapter 7: Flow Past Immersed Bodies
 
