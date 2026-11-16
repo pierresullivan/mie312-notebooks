@@ -4,6 +4,18 @@ Python notebooks that accompany the MIE312 lectures (University of Toronto). Eac
 
 **To use a notebook:** click its *Open in Colab* button, then choose *Runtime → Run all*. Nothing needs to be installed. Viewing a notebook needs no account; running it needs a Google account. To keep your own changes, use *File → Save a copy in Drive*.
 
+## Chapter 4: Differential Relations for Fluid Flow
+
+| Lecture | Notebook | |
+|---|---|---|
+| Lecture 3 (whole chapter) | Chapter 4 interactive notebook: material derivative, continuity, strain and vorticity, stream function and potential, Couette and Poiseuille flows, a symbolic field checker that reproduces the lecture's worked examples, and an exam-style practice question | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch4/Chapter4_Interactive.ipynb) |
+
+## Chapter 5: Dimensional Analysis and Similarity
+
+| Lecture | Notebook | |
+|---|---|---|
+| Lecture 3 (whole chapter) | Chapter 5 interactive notebook: the dimension matrix, repeating variables, data collapse, similarity, the lecture's Pi-theorem examples (5.2–5.5 and Taylor's blast wave), and exam practice (2025 Q1a; 2022 Q2) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch5/Chapter5_Interactive.ipynb) |
+
 ## Chapter 6: Viscous Flow in Ducts
 
 | Lecture | Notebook | |
