@@ -33,5 +33,11 @@ Python notebooks that accompany the MIE312 lectures (University of Toronto). Eac
 | Lecture 4 | Thwaites separation explorer: laminar separation for any *U*(*x*); Examples 7.20, 7.21 and 7.23 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch7/L4_Thwaites_Explorer.ipynb) |
 | Lecture 6 (whole chapter) | Chapter 7 interactive notebook: flat-plate boundary-layer growth and skin friction, sphere drag from creeping flow through the drag crisis, terminal settling velocity, and exam practice (2025 Final Q4; 2022 Q5) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/ch7/Chapter7_Interactive.ipynb) |
 
+## Final Lecture: Chapters 4–7 in Review
+
+| Lecture | Notebook | |
+|---|---|---|
+| Final lecture | Final lecture companion: Examples R.1–R.8, covering a velocity field to its pressure gradient, reducing Navier–Stokes for a draining film, Pi groups from the dimension matrix and model-to-prototype pump scaling, Type 1–3 pipe problems with three friction-factor methods, the golf-ball tipping speed, where flat-plate drag accumulates, and boundary-layer thicknesses for four assumed profiles | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pierresullivan/mie312-notebooks/blob/main/final-review/MIE312_Final_Lecture_Companion.ipynb) |
+
 ---
 Prof. Pierre Sullivan, Department of Mechanical and Industrial Engineering, University of Toronto.
